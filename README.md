@@ -1,6 +1,6 @@
 # 🧭 El Tesoro del Conocimiento - AR UCU
 
-Un juego de búsqueda del tesoro en Realidad Aumentada ambientado en el Edificio Sacré Coeur de la Universidad Católica del Uruguay.
+Un juego de búsqueda del tesoro en Realidad Aumentada ambientado en el Edificio Sacre Coeur de la Universidad Católica del Uruguay.
 
 ## 🎯 Descripción del Juego
 
